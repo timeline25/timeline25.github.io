@@ -15,61 +15,61 @@ This website contains the latest PDFs for download, linked from the QR codes on 
 
 | language | print | version | last updated |
 |----------|:-----:|:-------:|:------------:|
-| [Arabic (العربية)](https://timeline25.github.io/timeline_ar.pdf) | [link](https://timeline25.github.io/timeline_ar_print.pdf) |  6.11   |  2026-11-24  |
-| [Armenian (Հայերեն)](https://timeline25.github.io/timeline_hy.pdf) | [link](https://timeline25.github.io/timeline_hy_print.pdf) |  6.11   |  2026-11-24  |
-| [Bengali (বাংলা)](https://timeline25.github.io/timeline_bn.pdf) | [link](https://timeline25.github.io/timeline_bn_print.pdf) |  6.11   |  2026-11-24  |
-| [Bulgarian (български)](https://timeline25.github.io/timeline_bg.pdf) | [link](https://timeline25.github.io/timeline_bg_print.pdf) |  6.11   |  2026-11-24  |
-| [Cebuano (Bisayâ)](https://timeline25.github.io/timeline_ceb.pdf) | [link](https://timeline25.github.io/timeline_ceb_print.pdf) |  6.11   |  2026-11-24  |
-| [Chinese Cantonese (Simplified) [中文简体（广东话)]](https://timeline25.github.io/timeline_yue.pdf) | [link](https://timeline25.github.io/timeline_yue_print.pdf) |  6.11   |  2026-11-24  |
-| [Chinese Mandarin (Simplified) [中文简体（普通话)]](https://timeline25.github.io/timeline_zh.pdf) | [link](https://timeline25.github.io/timeline_zh_print.pdf) |  6.11   |  2026-11-24  |
-| [Dutch (Nederlands)](https://timeline25.github.io/timeline_nl.pdf) | [link](https://timeline25.github.io/timeline_nl_print.pdf) |  6.11   |  2026-11-24  |
-| [English](https://timeline25.github.io/timeline_en.pdf) | [link](https://timeline25.github.io/timeline_en_print.pdf) |  6.11   |  2026-11-24  |
-| [Estonian (eesti keel)](https://timeline25.github.io/timeline_et.pdf) | [link](https://timeline25.github.io/timeline_et_print.pdf) |  6.11   |  2026-11-24  |
-| [Fijian (Vosa Vaka-Viti)](https://timeline25.github.io/timeline_fj.pdf) | [link](https://timeline25.github.io/timeline_fj_print.pdf) |  6.11   |  2026-11-24  |
-| [Finnish (Suomi)](https://timeline25.github.io/timeline_fi.pdf) | [link](https://timeline25.github.io/timeline_fi_print.pdf) |  6.11   |  2026-11-24  |
-| [French (Français)](https://timeline25.github.io/timeline_fr.pdf) | [link](https://timeline25.github.io/timeline_fr_print.pdf) |  6.11   |  2026-11-24  |
-| [German (Deutsch)](https://timeline25.github.io/timeline_de.pdf) | [link](https://timeline25.github.io/timeline_de_print.pdf) |  6.11   |  2026-11-24  |
-| [Greek (Ελληνικά)](https://timeline25.github.io/timeline_el.pdf) | [link](https://timeline25.github.io/timeline_el_print.pdf) |  6.11   |  2026-11-24  |
-| [Hausa](https://timeline25.github.io/timeline_ha.pdf) | [link](https://timeline25.github.io/timeline_ha_print.pdf) |  6.11   |  2026-11-24  |
-| [Hebrew (עִבְרִית)](https://timeline25.github.io/timeline_he.pdf) | [link](https://timeline25.github.io/timeline_he_print.pdf) |  6.11   |  2026-11-24  |
-| [Hindi (हिन्दी)](https://timeline25.github.io/timeline_hi.pdf) | [link](https://timeline25.github.io/timeline_hi_print.pdf) |  6.11   |  2026-11-24  |
-| [Hungarian (Magyar)](https://timeline25.github.io/timeline_hu.pdf) | [link](https://timeline25.github.io/timeline_hu_print.pdf) |  6.11   |  2026-11-24  |
-| [Igbo (Ásụ̀sụ́ Ìgbò)](https://timeline25.github.io/timeline_ig.pdf) | [link](https://timeline25.github.io/timeline_ig_print.pdf) |  6.11   |  2026-11-24  |
-| [Iloko (Illocano)](https://timeline25.github.io/timeline_ilo.pdf) | [link](https://timeline25.github.io/timeline_ilo_print.pdf) |  6.11   |  2026-11-24  |
-| [Indonesian (Indonesia)](https://timeline25.github.io/timeline_id.pdf) | [link](https://timeline25.github.io/timeline_id_print.pdf) |  6.11   |  2026-11-24  |
-| [Italian (Italiano)](https://timeline25.github.io/timeline_it.pdf) | [link](https://timeline25.github.io/timeline_it_print.pdf) |  6.11   |  2026-11-24  |
-| [Japanese (日本語)](https://timeline25.github.io/timeline_ja.pdf) | [link](https://timeline25.github.io/timeline_ja_print.pdf) |  6.11   |  2026-11-24  |
-| [Javanese (Jawa)](https://timeline25.github.io/timeline_jv.pdf) | [link](https://timeline25.github.io/timeline_jv_print.pdf) |  6.11   |  2026-11-24  |
-| [Kankana-ey](https://timeline25.github.io/timeline_kne.pdf) | [link](https://timeline25.github.io/timeline_kne_print.pdf) |  6.11   |  2026-11-24  |
-| [Kannada (ಕನ್ನಡ)](https://timeline25.github.io/timeline_kn.pdf) | [link](https://timeline25.github.io/timeline_kn_print.pdf) |  6.11   |  2026-11-24  |
-| [Khmer (ខ្មែរ) with arabic numerals](https://timeline25.github.io/timeline_kman.pdf) | [link](https://timeline25.github.io/timeline_kman_print.pdf) |  6.11   |  2026-08-26  |
-| [Khmer (ខ្មែរ)](https://timeline25.github.io/timeline_km.pdf) | [link](https://timeline25.github.io/timeline_km_print.pdf) |  6.11   |  2026-11-24  |
-| [Kikongo](https://timeline25.github.io/timeline_kg.pdf) | [link](https://timeline25.github.io/timeline_kg_print.pdf) |  6.11   |  2026-11-24  |
-| [Korean (한국인)](https://timeline25.github.io/timeline_ko.pdf) | [link](https://timeline25.github.io/timeline_ko_print.pdf) |  6.11   |  2026-11-24  |
-| [Laotian (ລາວ)](https://timeline25.github.io/timeline_lo.pdf) | [link](https://timeline25.github.io/timeline_lo_print.pdf) |  6.11   |  2026-11-24  |
-| [Malay (Bahasa Melayu)](https://timeline25.github.io/timeline_ms.pdf) | [link](https://timeline25.github.io/timeline_ms_print.pdf) |  6.11   |  2026-11-24  |
-| [Malayalam (മലയാളം)](https://timeline25.github.io/timeline_ml.pdf) | [link](https://timeline25.github.io/timeline_ml_print.pdf) |  6.11   |  2026-11-24  |
-| [Marathi (मराठी)](https://timeline25.github.io/timeline_mr.pdf) | [link](https://timeline25.github.io/timeline_mr_print.pdf) |  6.11   |  2026-11-24  |
-| [Mongolian (монгол)](https://timeline25.github.io/timeline_mn.pdf) | [link](https://timeline25.github.io/timeline_mn_print.pdf) |  6.11   |  2026-11-24  |
-| [Myanmar (မြန်မာ)](https://timeline25.github.io/timeline_my.pdf) | [link](https://timeline25.github.io/timeline_my_print.pdf) |  6.11   |  2026-11-24  |
-| [Norwegian (Norsk)](https://timeline25.github.io/timeline_no.pdf) | [link](https://timeline25.github.io/timeline_no_print.pdf) |  6.11   |  2026-11-24  |
-| [Persian or Farsi (فارسی)](https://timeline25.github.io/timeline_fa.pdf) | [link](https://timeline25.github.io/timeline_fa_print.pdf) |  6.11   |  2026-11-24  |
-| [Polish (polski)](https://timeline25.github.io/timeline_pl.pdf) | [link](https://timeline25.github.io/timeline_pl_print.pdf) |  6.11   |  2026-09-04  |
-| [Portuguese (Português)](https://timeline25.github.io/timeline_pt.pdf) | [link](https://timeline25.github.io/timeline_pt_print.pdf) |  6.11   |  2026-11-24  |
-| [Punjabi (ਪੰਜਾਬੀ)](https://timeline25.github.io/timeline_pa.pdf) | [link](https://timeline25.github.io/timeline_pa_print.pdf) |  6.11   |  2026-11-24  |
-| [Russian (Русский)](https://timeline25.github.io/timeline_ru.pdf) | [link](https://timeline25.github.io/timeline_ru_print.pdf) |  6.11   |  2026-11-24  |
-| [Sinhala (සිංහල)](https://timeline25.github.io/timeline_si.pdf) | [link](https://timeline25.github.io/timeline_si_print.pdf) |  6.11   |  2026-11-24  |
-| [Spanish (Español)](https://timeline25.github.io/timeline_es.pdf) | [link](https://timeline25.github.io/timeline_es_print.pdf) |  6.11   |  2026-11-24  |
-| [Swahili (Kiswahili)](https://timeline25.github.io/timeline_sw.pdf) | [link](https://timeline25.github.io/timeline_sw_print.pdf) |  6.11   |  2026-11-24  |
-| [Swedish (Svenska)](https://timeline25.github.io/timeline_sv.pdf) | [link](https://timeline25.github.io/timeline_sv_print.pdf) |  6.11   |  2026-11-24  |
-| [Tagalog (Filipino)](https://timeline25.github.io/timeline_tl.pdf) | [link](https://timeline25.github.io/timeline_tl_print.pdf) |  6.11   |  2026-11-24  |
-| [Tamil (தமிழ்)](https://timeline25.github.io/timeline_ta.pdf) | [link](https://timeline25.github.io/timeline_ta_print.pdf) |  6.11   |  2026-11-24  |
-| [Telugu (తెలుగు)](https://timeline25.github.io/timeline_te.pdf) | [link](https://timeline25.github.io/timeline_te_print.pdf) |  6.11   |  2026-11-24  |
-| [Thai (ภาษาไทย)](https://timeline25.github.io/timeline_th.pdf) | [link](https://timeline25.github.io/timeline_th_print.pdf) |  6.11   |  2026-11-24  |
-| [Turkish (Türkçe)](https://timeline25.github.io/timeline_tr.pdf) | [link](https://timeline25.github.io/timeline_tr_print.pdf) |  6.11   |  2026-11-24  |
-| [Ukrainian (українська)](https://timeline25.github.io/timeline_uk.pdf) | [link](https://timeline25.github.io/timeline_uk_print.pdf) |  6.11   |  2026-11-24  |
-| [Urdu (اُردُو)](https://timeline25.github.io/timeline_ur.pdf) | [link](https://timeline25.github.io/timeline_ur_print.pdf) |  6.11   |  2026-11-24  |
-| [Vietnamese (Tiếng Việt)](https://timeline25.github.io/timeline_vi.pdf) | [link](https://timeline25.github.io/timeline_vi_print.pdf) |  6.11   |  2026-09-02  |
+| [Arabic (العربية)](https://timeline25.github.io/timeline_ar.pdf) | [link](https://timeline25.github.io/timeline_ar_print.pdf) |  6.12   |  2026-12-01  |
+| [Armenian (Հայերեն)](https://timeline25.github.io/timeline_hy.pdf) | [link](https://timeline25.github.io/timeline_hy_print.pdf) |  6.12   |  2026-12-01  |
+| [Bengali (বাংলা)](https://timeline25.github.io/timeline_bn.pdf) | [link](https://timeline25.github.io/timeline_bn_print.pdf) |  6.12   |  2026-12-01  |
+| [Bulgarian (български)](https://timeline25.github.io/timeline_bg.pdf) | [link](https://timeline25.github.io/timeline_bg_print.pdf) |  6.12   |  2026-12-01  |
+| [Cebuano (Bisayâ)](https://timeline25.github.io/timeline_ceb.pdf) | [link](https://timeline25.github.io/timeline_ceb_print.pdf) |  6.12   |  2026-12-01  |
+| [Chinese Cantonese (Simplified) [中文简体（广东话)]](https://timeline25.github.io/timeline_yue.pdf) | [link](https://timeline25.github.io/timeline_yue_print.pdf) |  6.12   |  2026-12-01  |
+| [Chinese Mandarin (Simplified) [中文简体（普通话)]](https://timeline25.github.io/timeline_zh.pdf) | [link](https://timeline25.github.io/timeline_zh_print.pdf) |  6.12   |  2026-12-01  |
+| [Dutch (Nederlands)](https://timeline25.github.io/timeline_nl.pdf) | [link](https://timeline25.github.io/timeline_nl_print.pdf) |  6.12   |  2026-12-01  |
+| [English](https://timeline25.github.io/timeline_en.pdf) | [link](https://timeline25.github.io/timeline_en_print.pdf) |  6.12   |  2026-12-01  |
+| [Estonian (eesti keel)](https://timeline25.github.io/timeline_et.pdf) | [link](https://timeline25.github.io/timeline_et_print.pdf) |  6.12   |  2026-12-01  |
+| [Fijian (Vosa Vaka-Viti)](https://timeline25.github.io/timeline_fj.pdf) | [link](https://timeline25.github.io/timeline_fj_print.pdf) |  6.12   |  2026-12-01  |
+| [Finnish (Suomi)](https://timeline25.github.io/timeline_fi.pdf) | [link](https://timeline25.github.io/timeline_fi_print.pdf) |  6.12   |  2026-12-01  |
+| [French (Français)](https://timeline25.github.io/timeline_fr.pdf) | [link](https://timeline25.github.io/timeline_fr_print.pdf) |  6.12   |  2026-12-01  |
+| [German (Deutsch)](https://timeline25.github.io/timeline_de.pdf) | [link](https://timeline25.github.io/timeline_de_print.pdf) |  6.12   |  2026-12-01  |
+| [Greek (Ελληνικά)](https://timeline25.github.io/timeline_el.pdf) | [link](https://timeline25.github.io/timeline_el_print.pdf) |  6.12   |  2026-12-01  |
+| [Hausa](https://timeline25.github.io/timeline_ha.pdf) | [link](https://timeline25.github.io/timeline_ha_print.pdf) |  6.12   |  2026-12-01  |
+| [Hebrew (עִבְרִית)](https://timeline25.github.io/timeline_he.pdf) | [link](https://timeline25.github.io/timeline_he_print.pdf) |  6.12   |  2026-12-01  |
+| [Hindi (हिन्दी)](https://timeline25.github.io/timeline_hi.pdf) | [link](https://timeline25.github.io/timeline_hi_print.pdf) |  6.12   |  2026-12-01  |
+| [Hungarian (Magyar)](https://timeline25.github.io/timeline_hu.pdf) | [link](https://timeline25.github.io/timeline_hu_print.pdf) |  6.12   |  2026-12-01  |
+| [Igbo (Ásụ̀sụ́ Ìgbò)](https://timeline25.github.io/timeline_ig.pdf) | [link](https://timeline25.github.io/timeline_ig_print.pdf) |  6.12   |  2026-12-01  |
+| [Iloko (Illocano)](https://timeline25.github.io/timeline_ilo.pdf) | [link](https://timeline25.github.io/timeline_ilo_print.pdf) |  6.12   |  2026-12-01  |
+| [Indonesian (Indonesia)](https://timeline25.github.io/timeline_id.pdf) | [link](https://timeline25.github.io/timeline_id_print.pdf) |  6.12   |  2026-12-01  |
+| [Italian (Italiano)](https://timeline25.github.io/timeline_it.pdf) | [link](https://timeline25.github.io/timeline_it_print.pdf) |  6.12   |  2026-12-01  |
+| [Japanese (日本語)](https://timeline25.github.io/timeline_ja.pdf) | [link](https://timeline25.github.io/timeline_ja_print.pdf) |  6.12   |  2026-12-01  |
+| [Javanese (Jawa)](https://timeline25.github.io/timeline_jv.pdf) | [link](https://timeline25.github.io/timeline_jv_print.pdf) |  6.12   |  2026-12-01  |
+| [Kankana-ey](https://timeline25.github.io/timeline_kne.pdf) | [link](https://timeline25.github.io/timeline_kne_print.pdf) |  6.12   |  2026-12-01  |
+| [Kannada (ಕನ್ನಡ)](https://timeline25.github.io/timeline_kn.pdf) | [link](https://timeline25.github.io/timeline_kn_print.pdf) |  6.12   |  2026-12-01  |
+| [Khmer (ខ្មែរ) with arabic numerals](https://timeline25.github.io/timeline_kman.pdf) | [link](https://timeline25.github.io/timeline_kman_print.pdf) |  6.12   |  2026-12-01  |
+| [Khmer (ខ្មែរ)](https://timeline25.github.io/timeline_km.pdf) | [link](https://timeline25.github.io/timeline_km_print.pdf) |  6.12   |  2026-12-01  |
+| [Kikongo](https://timeline25.github.io/timeline_kg.pdf) | [link](https://timeline25.github.io/timeline_kg_print.pdf) |  6.12   |  2026-12-01  |
+| [Korean (한국인)](https://timeline25.github.io/timeline_ko.pdf) | [link](https://timeline25.github.io/timeline_ko_print.pdf) |  6.12   |  2026-12-01  |
+| [Laotian (ລາວ)](https://timeline25.github.io/timeline_lo.pdf) | [link](https://timeline25.github.io/timeline_lo_print.pdf) |  6.12   |  2026-12-01  |
+| [Malay (Bahasa Melayu)](https://timeline25.github.io/timeline_ms.pdf) | [link](https://timeline25.github.io/timeline_ms_print.pdf) |  6.12   |  2026-12-01  |
+| [Malayalam (മലയാളം)](https://timeline25.github.io/timeline_ml.pdf) | [link](https://timeline25.github.io/timeline_ml_print.pdf) |  6.12   |  2026-12-01  |
+| [Marathi (मराठी)](https://timeline25.github.io/timeline_mr.pdf) | [link](https://timeline25.github.io/timeline_mr_print.pdf) |  6.12   |  2026-12-01  |
+| [Mongolian (монгол)](https://timeline25.github.io/timeline_mn.pdf) | [link](https://timeline25.github.io/timeline_mn_print.pdf) |  6.12   |  2026-12-01  |
+| [Myanmar (မြန်မာ)](https://timeline25.github.io/timeline_my.pdf) | [link](https://timeline25.github.io/timeline_my_print.pdf) |  6.12   |  2026-12-01  |
+| [Norwegian (Norsk)](https://timeline25.github.io/timeline_no.pdf) | [link](https://timeline25.github.io/timeline_no_print.pdf) |  6.12   |  2026-12-01  |
+| [Persian or Farsi (فارسی)](https://timeline25.github.io/timeline_fa.pdf) | [link](https://timeline25.github.io/timeline_fa_print.pdf) |  6.12   |  2026-12-01  |
+| [Polish (polski)](https://timeline25.github.io/timeline_pl.pdf) | [link](https://timeline25.github.io/timeline_pl_print.pdf) |  6.12   |  2026-12-01  |
+| [Portuguese (Português)](https://timeline25.github.io/timeline_pt.pdf) | [link](https://timeline25.github.io/timeline_pt_print.pdf) |  6.12   |  2026-12-01  |
+| [Punjabi (ਪੰਜਾਬੀ)](https://timeline25.github.io/timeline_pa.pdf) | [link](https://timeline25.github.io/timeline_pa_print.pdf) |  6.12   |  2026-12-01  |
+| [Russian (Русский)](https://timeline25.github.io/timeline_ru.pdf) | [link](https://timeline25.github.io/timeline_ru_print.pdf) |  6.12   |  2026-12-01  |
+| [Sinhala (සිංහල)](https://timeline25.github.io/timeline_si.pdf) | [link](https://timeline25.github.io/timeline_si_print.pdf) |  6.12   |  2026-12-01  |
+| [Spanish (Español)](https://timeline25.github.io/timeline_es.pdf) | [link](https://timeline25.github.io/timeline_es_print.pdf) |  6.12   |  2026-12-01  |
+| [Swahili (Kiswahili)](https://timeline25.github.io/timeline_sw.pdf) | [link](https://timeline25.github.io/timeline_sw_print.pdf) |  6.12   |  2026-12-01  |
+| [Swedish (Svenska)](https://timeline25.github.io/timeline_sv.pdf) | [link](https://timeline25.github.io/timeline_sv_print.pdf) |  6.12   |  2026-12-01  |
+| [Tagalog (Filipino)](https://timeline25.github.io/timeline_tl.pdf) | [link](https://timeline25.github.io/timeline_tl_print.pdf) |  6.12   |  2026-12-01  |
+| [Tamil (தமிழ்)](https://timeline25.github.io/timeline_ta.pdf) | [link](https://timeline25.github.io/timeline_ta_print.pdf) |  6.12   |  2026-12-01  |
+| [Telugu (తెలుగు)](https://timeline25.github.io/timeline_te.pdf) | [link](https://timeline25.github.io/timeline_te_print.pdf) |  6.12   |  2026-12-01  |
+| [Thai (ภาษาไทย)](https://timeline25.github.io/timeline_th.pdf) | [link](https://timeline25.github.io/timeline_th_print.pdf) |  6.12   |  2026-12-01  |
+| [Turkish (Türkçe)](https://timeline25.github.io/timeline_tr.pdf) | [link](https://timeline25.github.io/timeline_tr_print.pdf) |  6.12   |  2026-12-01  |
+| [Ukrainian (українська)](https://timeline25.github.io/timeline_uk.pdf) | [link](https://timeline25.github.io/timeline_uk_print.pdf) |  6.12   |  2026-12-01  |
+| [Urdu (اُردُو)](https://timeline25.github.io/timeline_ur.pdf) | [link](https://timeline25.github.io/timeline_ur_print.pdf) |  6.12   |  2026-12-01  |
+| [Vietnamese (Tiếng Việt)](https://timeline25.github.io/timeline_vi.pdf) | [link](https://timeline25.github.io/timeline_vi_print.pdf) |  6.12   |  2026-12-01  |
 
 <!-- end marker table translations -->
 
